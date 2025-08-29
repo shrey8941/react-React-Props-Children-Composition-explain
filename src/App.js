@@ -1,25 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import './App.css'
+import styles from './App.module.css'
+import Friend from "./components/Friend";
+import Buttons from "./components/Button";
+import Card from "./components/Card";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+function App(){
+  return(
+    <div className={styles.conatiner}>
+    {/* props.name */}
+{/* 
+     <Friend name="Shubham"/>
+     <Friend name="Shreyansh"/>
+     <Friend name="Utkarsh"/> */}
+     
+    {/* props.children */}
+
+     {/* <Buttons>Login</Buttons>
+     <Buttons>Sign Up</Buttons>
+     <Buttons>Submit Form</Buttons> */}
+     
+     <Card title="Statistics">
+      <Card type="bar"/>
+      <p>React data analysis</p>
+     </Card>
+
     </div>
-  );
+  )
 }
 
 export default App;
